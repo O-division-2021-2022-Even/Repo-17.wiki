@@ -14,7 +14,18 @@ BLDC motor ![image](https://user-images.githubusercontent.com/104999034/17063423
 |6.| Light signal | LED light ![image](https://user-images.githubusercontent.com/104999034/170634972-7e6148ac-72c5-4048-ba14-eab043cb57a5.png) |
     RED indicator ![image](https://user-images.githubusercontent.com/104999034/170635074-c09b2b63-882c-4f4d-a60b-66cafe82de84.png) ||
 |7.| Processor completion indicator | LED indicator 
-![image](https://user-images.githubusercontent.com/104999034/170635273-98f20424-40f2-4005-b5c1-21d360a59cfc.png) |
+![image](https://user-images.githubusercontent.com/104999034/170635273-98f20424-40f2-4005-b5c1-21d360a59cfc.png) | Buzzer 
+![image](https://user-images.githubusercontent.com/104999034/170635442-31618fc3-8ad8-4173-aecd-77fa9b1d3236.png) | Speaker 
+![image](https://user-images.githubusercontent.com/104999034/170635569-8d48af84-d020-4523-8138-34505a349f6f.png) | LCD display
+![image](https://user-images.githubusercontent.com/104999034/170635651-b10e22d4-5e96-43df-9392-932deab32154.png) |
+|8.| Moving mechanism | Gear mechanism 
+![image](https://user-images.githubusercontent.com/104999034/170635778-c7e1d4af-741c-4e49-a602-c62c0947916d.png) |
+Pulley system ![image](https://user-images.githubusercontent.com/104999034/170635888-45e045fe-fb74-4457-9609-76030e9b05b8.png) |
+
+
+
+
+
 
 
 
